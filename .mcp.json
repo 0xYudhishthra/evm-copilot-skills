@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "evm-copilot": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.luca3.com/mcp"],
+      "description": "EVM Copilot — competitive intelligence for the EVM ecosystem"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "evm-copilot",
+  "version": "1.0.0",
+  "description": "Competitive intelligence for the EVM ecosystem — search 18,000+ projects, validate ideas, check VC funding, and analyze market gaps",
+  "skills": ["./evm-copilot-researcher"],
+  "mcpServers": ["./.mcp.json"]
+}
